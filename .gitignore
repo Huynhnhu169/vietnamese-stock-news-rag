@@ -1,0 +1,41 @@
+﻿# Secrets
+.env
+*.env
+
+# Old/generated notebook artifacts
+output.txt
+cleaned_output.txt
+output_embeddings.npy
+*.npy
+*.pkl
+*.faiss
+*.index
+
+# Local crawled or processed data
+# Full article content should not be committed to public GitHub.
+data/raw/
+data/processed/
+outputs/
+runs/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
